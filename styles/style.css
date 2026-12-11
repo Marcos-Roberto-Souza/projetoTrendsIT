@@ -1,0 +1,95 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#121212;
+    color:white;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#1e1e1e,#121212);
+    text-align:center;
+    padding:50px;
+}
+
+img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    margin-top:30px;
+    object-fit: cover;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    color:#00bfff;
+}
+
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+h2{
+    margin-bottom:20px;
+    color:#00bfff;
+}
+
+.sobre .card{
+    background:#1e1e1e;
+    display:grid;
+    grid-template-columns: 1.5fr 3fr 1fr;
+    padding:20px;
+    border-radius:12px;
+    border:1px solid #2c2c2c;
+    box-shadow:0 4px 10px rgba(0,0,0,.3);
+}
+
+.card:hover{
+    text-decoration:underline;
+}
+
+.card a{
+    display:inline-block;
+    margin-top:10px;
+    text-decoration:none;
+    color:#00bfff;
+}
+
+.skill{
+    color:#96ccda;
+    font-weight:bold;
+    font-size:1.3rem;
+}
+
+footer{
+    background:#1e1e1e;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+strong{
+    color:#4e83d3;
+    text-decoration:underline;
+}
+
+.contato{
+    color:#37b4dd;
+    list-style:none;
+    padding:0;
+}
+
+.contato li a{
+    color:#07b9f0;
+    text-decoration:none;
+}
